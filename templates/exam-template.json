@@ -1,0 +1,255 @@
+{
+  "title": "General IT Mock Exam",
+  "questions": [
+    {
+      "topic": "Networking",
+      "question": "A laptop can reach a web server by IP address, but the server’s name won’t resolve. Which service should you check first?",
+      "options": [
+        {
+          "text": "DHCP",
+          "explanation": "DHCP assigns network settings. The laptop already has enough connectivity to reach the server by IP."
+        },
+        {
+          "text": "DNS",
+          "explanation": "The failure happens when the laptop needs to look up the server’s name."
+        },
+        {
+          "text": "NTP",
+          "explanation": "NTP synchronizes clocks. It does not look up host addresses."
+        },
+        {
+          "text": "SMTP",
+          "explanation": "SMTP transfers email between mail systems."
+        }
+      ],
+      "answer": 1,
+      "explanation": "DNS translates names into IP addresses. Testing the same server by both name and address helps isolate a name resolution problem.",
+      "ar": "يحوّل نظام أسماء النطاقات DNS الأسماء إلى عناوين IP. نجاح الاتصال بالعنوان فقط يشير إلى مشكلة في حل الأسماء."
+    },
+    {
+      "topic": "Hardware",
+      "question": "A designer opens several large projects at once. Memory usage reaches 99%, and the computer starts paging heavily to disk. Which upgrade directly addresses the bottleneck?",
+      "options": [
+        {
+          "text": "A higher-resolution monitor",
+          "explanation": "Screen resolution changes the display, not the amount of working memory."
+        },
+        {
+          "text": "A larger storage drive",
+          "explanation": "More drive space increases storage capacity but leaves the memory shortage in place."
+        },
+        {
+          "text": "More RAM",
+          "explanation": "The projects can stay in working memory together, reducing paging."
+        },
+        {
+          "text": "A faster network adapter",
+          "explanation": "A network upgrade affects data transfers between devices, not local memory pressure."
+        }
+      ],
+      "answer": 2,
+      "explanation": "RAM holds the working data of running programs. When the active data exceeds available RAM, moving pages to and from storage can slow the computer down.",
+      "ar": "تحتفظ ذاكرة RAM ببيانات البرامج النشطة. زيادتها تقلل الحاجة إلى نقل البيانات بين الذاكرة والقرص."
+    },
+    {
+      "topic": "Operating systems",
+      "question": "An application has stopped responding. Which tool lets you identify its running process and end it without restarting the computer?",
+      "options": [
+        {
+          "text": "Process manager",
+          "explanation": "You can select the unresponsive process and end it directly."
+        },
+        {
+          "text": "Disk partition editor",
+          "explanation": "A partition editor changes how storage space is divided."
+        },
+        {
+          "text": "File compression utility",
+          "explanation": "Compression tools reduce file size."
+        },
+        {
+          "text": "Boot manager",
+          "explanation": "A boot manager selects an operating system during startup."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An operating system tracks each running instance of a program as a process. A process manager can end one process while other programs keep running.",
+      "ar": "يدير نظام التشغيل البرامج النشطة كعمليات منفصلة، ويمكن لمدير العمليات إنهاء عملية واحدة دون إعادة تشغيل الجهاز."
+    },
+    {
+      "topic": "Storage",
+      "question": "A laptop needs a storage device with no moving parts that keeps files when power is off. Which device meets both requirements?",
+      "options": [
+        {
+          "text": "RAM module",
+          "explanation": "Ordinary system RAM loses its contents when power is removed."
+        },
+        {
+          "text": "Mechanical hard drive",
+          "explanation": "A hard drive retains files, but its platters spin."
+        },
+        {
+          "text": "CPU cache",
+          "explanation": "CPU cache is volatile and designed for short-term access by the processor."
+        },
+        {
+          "text": "Solid-state drive (SSD)",
+          "explanation": "Flash storage meets both the persistence and mechanical requirements."
+        }
+      ],
+      "answer": 3,
+      "explanation": "A solid-state drive stores files in nonvolatile flash memory. It retains data without power and uses no spinning platters.",
+      "ar": "يخزن قرص SSD البيانات في ذاكرة فلاش غير متطايرة، فتظل محفوظة دون كهرباء ولا يحتاج إلى أجزاء متحركة."
+    },
+    {
+      "topic": "Databases",
+      "question": "Two customers have the same name. Which database feature ensures each customer row has a unique, nonempty identifier?",
+      "options": [
+        {
+          "text": "A default value",
+          "explanation": "A default supplies a value when one is omitted, but many rows can receive the same default."
+        },
+        {
+          "text": "A primary key on customer ID",
+          "explanation": "The database enforces uniqueness and rejects a missing key."
+        },
+        {
+          "text": "A sort on customer name",
+          "explanation": "Sorting changes the order of rows without enforcing uniqueness."
+        },
+        {
+          "text": "A foreign key to a city table",
+          "explanation": "Many customers can refer to the same city."
+        }
+      ],
+      "answer": 1,
+      "explanation": "A primary key must be unique and cannot be null. An assigned customer ID can distinguish people even if they share a name.",
+      "ar": "يجب أن يكون المفتاح الأساسي فريدًا ولا يقبل قيمة NULL، لذلك يمكنه تمييز العملاء حتى لو تطابقت أسماؤهم."
+    },
+    {
+      "topic": "Networking",
+      "question": "An office printer is on another IP subnet. With no more specific route available, where does a workstation send the packet first?",
+      "options": [
+        {
+          "text": "The DNS resolver",
+          "explanation": "A resolver looks up names. It does not forward the print job."
+        },
+        {
+          "text": "The DHCP server",
+          "explanation": "DHCP can tell clients which gateway to use, but assigning settings is different from routing packets."
+        },
+        {
+          "text": "The default gateway",
+          "explanation": "The workstation uses its default route to reach the remote network."
+        },
+        {
+          "text": "The local loopback interface",
+          "explanation": "Loopback traffic stays on the workstation itself."
+        }
+      ],
+      "answer": 2,
+      "explanation": "The default gateway forwards traffic to destinations outside the local subnet when no more specific route matches.",
+      "ar": "توجّه البوابة الافتراضية حركة البيانات إلى خارج الشبكة الفرعية المحلية عند عدم وجود مسار أكثر تحديدًا."
+    },
+    {
+      "topic": "Data recovery",
+      "question": "A document was overwritten this morning. You need the exact version saved yesterday. Which resource is most useful?",
+      "options": [
+        {
+          "text": "A versioned backup from yesterday",
+          "explanation": "It contains the earlier content you need."
+        },
+        {
+          "text": "A mirror containing only the latest files",
+          "explanation": "A current mirror can already contain the overwritten document."
+        },
+        {
+          "text": "An empty recycle bin",
+          "explanation": "A recycle bin does not provide a history of file edits."
+        },
+        {
+          "text": "A shortcut to the current document",
+          "explanation": "A shortcut points to the same file rather than storing an earlier copy."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Versioned backups retain earlier snapshots. Restoring the snapshot from before the overwrite recovers the previous content.",
+      "ar": "تحتفظ النسخ الاحتياطية ذات الإصدارات بنسخ سابقة، ويمكن استعادة نسخة الأمس قبل استبدال الملف."
+    },
+    {
+      "topic": "Cloud computing",
+      "question": "A team uses a browser-based spreadsheet. The provider runs the application, installs updates and manages the servers. Which service model is the team using?",
+      "options": [
+        {
+          "text": "Infrastructure as a Service (IaaS)",
+          "explanation": "IaaS provides infrastructure such as virtual machines for customers to manage."
+        },
+        {
+          "text": "Platform as a Service (PaaS)",
+          "explanation": "PaaS gives developers a managed environment for deploying their own applications."
+        },
+        {
+          "text": "On-premises hosting",
+          "explanation": "The provider runs the servers here, not the team’s own IT department."
+        },
+        {
+          "text": "Software as a Service (SaaS)",
+          "explanation": "The team consumes a finished application without maintaining its underlying systems."
+        }
+      ],
+      "answer": 3,
+      "explanation": "Software as a Service (SaaS) provides a complete application. Customers use its features while the provider operates the software and infrastructure.",
+      "ar": "تتيح البرمجيات كخدمة SaaS استخدام تطبيق جاهز، ويتولى المزود تشغيل البرمجيات والبنية التحتية وتحديثهما."
+    },
+    {
+      "topic": "Files and data",
+      "question": "You need to transfer a simple table between two applications. The recipient asks for a plain-text file with comma-separated fields. Which format should you choose?",
+      "options": [
+        {
+          "text": "PNG",
+          "explanation": "PNG stores pixels in an image rather than editable table fields."
+        },
+        {
+          "text": "CSV",
+          "explanation": "CSV is designed for the requested text-based table exchange."
+        },
+        {
+          "text": "PDF",
+          "explanation": "PDF preserves a document’s visual layout rather than a comma-delimited table."
+        },
+        {
+          "text": "ZIP",
+          "explanation": "ZIP packages files into an archive. It does not define how table fields are separated."
+        }
+      ],
+      "answer": 1,
+      "explanation": "CSV stands for comma-separated values. Each record contains fields separated by commas, and fields containing commas can be quoted.",
+      "ar": "يحفظ تنسيق CSV البيانات كحقول نصية تفصلها فواصل، ويمكن وضع الحقول التي تحتوي على فواصل بين علامتي اقتباس."
+    },
+    {
+      "topic": "Databases",
+      "question": "A product table contains 1,000 rows. Which SQL clause filters the results so only products with a price below 50 are returned?",
+      "options": [
+        {
+          "text": "ORDER BY",
+          "explanation": "Sorting by price changes the order but keeps products at every price."
+        },
+        {
+          "text": "GROUP BY",
+          "explanation": "Grouping combines rows by shared values for operations such as counting."
+        },
+        {
+          "text": "WHERE",
+          "explanation": "The condition is evaluated for each row to decide whether it appears in the result."
+        },
+        {
+          "text": "LIMIT",
+          "explanation": "A row limit caps the number of results without checking the price."
+        }
+      ],
+      "answer": 2,
+      "explanation": "The query SELECT * FROM products WHERE price < 50 returns only rows that satisfy the price condition. A price of exactly 50 is excluded.",
+      "ar": "تحدد عبارة WHERE الصفوف المطابقة للشرط. الشرط price < 50 يستبعد المنتجات التي يساوي سعرها 50."
+    }
+  ]
+}

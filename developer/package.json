@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "fzstd": "^0.1.1",
+    "playwright-core": "^1.66.1",
+    "sql.js": "^1.17.0"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.cjs && node features.cjs && node layout.cjs && node usability.cjs",
+    "package": "node portable.cjs"
+  },
+  "name": "exam-library"
+}

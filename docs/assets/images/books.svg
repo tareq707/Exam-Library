@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220">
+<defs>
+ <path id="star" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12" fill="#ffc592"/>
+ <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#9ac9c7" opacity=".32"/></pattern>
+</defs>
+<ellipse fill="url(#dots)" cx="215" cy="115" rx="199" ry="95"/>
+<ellipse fill="#101c21" opacity=".36" cx="214" cy="188" rx="144" ry="12"/>
+<g fill="#6b9f9d">
+<path d="M300 176Q287 117 348 73Q355 116 300 176M308 176Q330 122 388 128Q364 167 308 176"/>
+<path fill="#457576" d="M310 177Q346 150 377 163Q356 189 310 177M112 174Q59 158 48 119Q94 122 112 174M116 168Q82 119 97 89Q127 110 116 168"/>
+</g>
+<g stroke="#b2d5c7" stroke-width="1.4" fill="none"><path d="M60 132l52 42m218-68-31 70 65-39"/></g>
+<g stroke="#152c33" stroke-width="2.6" stroke-linejoin="round">
+<g transform="translate(102 143)">
+<path fill="#67aaa5" d="M214 0H20C-7 0-7 44 20 44h194v-7H22V7h192Z"/>
+<path fill="#eadbc4" d="M210 7H21C4 7 4 37 21 37h189q-6-15 0-30Z"/>
+<path stroke="#b6a58e" stroke-width="1.5" d="M45 16h160M15 25h158m7 4h24"/>
+<path fill="#ed996b" d="M154 17h21v40l-11-8-10 8Z"/>
+</g>
+<g transform="translate(126 101) rotate(1)">
+<path fill="#de865a" d="M0 0h177c28 0 28 41 0 41H0Z"/>
+<path fill="#f5b27d" d="M30 0h147c28 0 28 41 0 41H30q17-20 0-41Z"/>
+<path fill="#fae7c7" d="M0 6h30q9 14 0 29H0Q6 20 0 6Z"/>
+<path d="M52 1q12 19 0 39M60 1q12 19 0 39M161 1q12 19 0 39M169 1q12 19 0 39" fill="none"/>
+<rect x="82" y="14" width="63" height="13" rx="3" fill="#ffdaab"/>
+</g>
+<g transform="translate(87 62) rotate(-5 100 40)">
+<path fill="#4e8186" d="M203 0H23C-6 0-6 48 23 48h180v-7H24V7h179Z"/>
+<path fill="#f9e5c8" d="M200 7H24C4 7 4 41 24 41h176q-6-16 0-34Z"/>
+<path stroke="#c5b59f" stroke-width="1.6" d="M37 16h160M17 26h110m9 5h61"/>
+<path fill="#78bab0" d="M52 17h21v39L62 47 52 56Z"/>
+</g>
+<g transform="translate(149 43) rotate(-5)">
+<rect width="126" height="15" rx="5" fill="#ffbd80"/>
+<path fill="#f29b8b" d="M15 0H5Q0 0 0 5v5q0 5 5 5h10Z"/>
+<path fill="#9dc5bc" d="M15 0h10v15H15Z"/>
+<path fill="#ffe0af" d="M125 0l24 8-24 7Z"/><path d="M140 5v6l9-3Z"/>
+<path stroke="#dc8759" d="M27 10h96"/>
+</g></g>
+<use href="#star" x="69" y="62"/><use href="#star" x="328" y="48"/><use href="#star" transform="translate(371 95) scale(.65)"/><use href="#star" transform="translate(112 32) scale(.55)"/>
+</svg>
