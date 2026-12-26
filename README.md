@@ -1,8 +1,10 @@
 # Exam Library
 
+**[Open Exam Library online](https://tareq707.github.io/Exam-Library/)** — No download or account required.
+
 Turn study notes into practice exams and flashcards. Exam Library runs in your browser and works offline without an account.
 
-## Open the app
+## Run locally
 
 1. Extract the entire ZIP.
 2. Double-click **OPEN EXAM LIBRARY.html**.
